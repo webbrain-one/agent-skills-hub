@@ -1,4 +1,5 @@
 
+
 <div align="center">
 
 **[English](README_EN.md)** | **[简体中文](README.md)**
@@ -7,7 +8,7 @@
 
 [![Python Version](https://img.shields.io/badge/python-3.7+-blue.svg)](https://www.python.org/downloads/)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/version-1.6.10-orange.svg)](https://github.com/youzaiAGI/agent-skills-hub)
+[![Version](https://img.shields.io/badge/version-1.6.26-orange.svg)](https://github.com/youzaiAGI/agent-skills-hub)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](https://github.com/youzaiAGI/agent-skills-hub)
 
 **AI Agent 技能包统一管理工具**
@@ -118,7 +119,7 @@ pip install -e .
 
 ```bash
 skill --version
-# 输出: Agent Skills Hub v1.6.10
+# 输出: Agent Skills Hub v1.6.26
 ```
 
 ---
